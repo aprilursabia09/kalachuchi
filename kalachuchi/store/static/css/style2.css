@@ -1,0 +1,42 @@
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f1f1f1;
+}
+
+.card {
+    border-radius: 10px;
+    margin-top: 20px;
+}
+
+.card-header {
+    border-radius: 10px 10px 0 0;
+}
+
+.card-body {
+    padding: 30px;
+}
+
+button.btn-danger {
+    background-color: #e74c3c;
+    border: none;
+    padding: 10px 20px;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 5px;
+}
+
+button.btn-danger:hover {
+    background-color: #c0392b;
+}
+
+button.btn-light {
+    padding: 10px 20px;
+    font-size: 16px;
+    border-radius: 5px;
+    background-color: #f8f9fa;
+    border: 1px solid #ccc;
+}
+
+button.btn-light:hover {
+    background-color: #e2e6ea;
+}

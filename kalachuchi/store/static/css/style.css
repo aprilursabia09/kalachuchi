@@ -1,0 +1,380 @@
+body {
+    font-family: 'Arial', sans-serif;
+    background: #f8f9fa;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background: #ff69b4;
+    padding: 80px 20px 20px;
+    text-align: center;
+    color: white;
+    position: relative;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 36px;
+    font-weight: bold;
+}
+
+header p {
+    font-size: 18px;
+    margin: 10px 0;
+}
+
+#search-bar {
+    margin-top: 20px;
+}
+
+#search-input {
+    padding: 10px;
+    width: 250px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+#search-button {
+    padding: 10px 15px;
+    background-color: #ff69b4;
+    border: none;
+    color: white;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+#search-button:hover {
+    background-color: #e55a8b;
+}
+
+#categories {
+    padding: 20px;
+    background: #fff;
+    margin: 20px 0;
+    text-align: center;
+}
+
+#category-list a {
+    text-decoration: none;
+    color: #ff69b4;
+    margin: 10px;
+    font-weight: bold;
+    font-size: 16px;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+#category-list a:hover {
+    background-color: #ffebf2;
+}
+
+#product-list {
+    padding: 20px;
+    background: #fff;
+    margin-bottom: 20px;
+}
+
+/* styles.css */
+
+/* Add Product Link Styling */
+.add-product-link {
+    display: inline-block;
+    text-decoration: none;
+    color: white;
+    background-color: #ff69b4; /* Pink background */
+    padding: 12px 25px;
+    font-size: 1rem;
+    border-radius: 5px;
+    text-align: center;
+    transition: background-color 0.3s, transform 0.3s, box-shadow 0.3s ease-in-out;
+    font-weight: bold;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Add slight shadow for depth */
+}
+
+.add-product-link:hover {
+    background-color: #d63384; /* Darker pink on hover */
+    transform: scale(1.05); /* Slight zoom effect on hover */
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2); /* Enhanced shadow on hover */
+}
+
+/* Hover animation */
+.add-product-link:focus, .add-product-link:hover {
+    animation: pulseAnimation 0.6s infinite; /* Animation on hover/focus */
+}
+
+/* Pulse Animation */
+@keyframes pulseAnimation {
+    0% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.1); /* Slightly grow the element */
+    }
+    100% {
+        transform: scale(1);
+    }
+}
+
+/* Ensure the link behaves well on mobile and small screens */
+@media (max-width: 600px) {
+    .add-product-link {
+        font-size: 0.9rem; /* Slightly smaller text on small screens */
+        padding: 10px 20px;
+    }
+}
+
+
+#product-list-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 20px;
+    justify-items: center;
+}
+
+.product {
+    background: #fafafa;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    width: 100%;
+}
+
+.product img {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.product h3 {
+    margin-top: 15px;
+    font-size: 18px;
+    color: #333;
+}
+
+.product p {
+    font-size: 14px;
+    color: #555;
+}
+
+.product a {
+    text-decoration: none;
+    color: #ff69b4;
+    font-weight: bold;
+    margin: 5px;
+}
+
+.product a:hover {
+    text-decoration: underline;
+}
+
+footer {
+    background: #ff69b4;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    font-size: 14px;
+}
+
+footer a {
+    color: white;
+    text-decoration: none;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+.product {
+    border: 1px solid #eee;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: center;
+    background-color: #fff;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.product:hover {
+    transform: scale(1.05);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.product img {
+    border-radius: 10px;
+    max-width: 150px;
+    max-height: 150px;
+}
+
+.product h3 {
+    font-size: 1.2em;
+    margin-top: 10px;
+    color: #d63384;
+}
+
+.product .price {
+    font-size: 1.1em;
+    font-weight: bold;
+    color: #d63384;
+}
+
+.category-badge {
+    background-color: #ffd6e7;
+    color: #d63384;
+    padding: 5px 10px;
+    border-radius: 5px;
+    font-size: 0.9em;
+    margin-top: 10px;
+}
+
+.product-detail {
+    display: flex;
+    justify-content: center;
+    margin-top: 30px;
+}
+
+.detail-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    max-width: 600px;
+    padding: 20px;
+    background: #ffe6f0;
+    border-radius: 20px;
+    box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+}
+
+.detail-image {
+    width: 100%;
+    max-width: 400px;
+    border-radius: 10px;
+}
+
+.detail-info {
+    margin-top: 20px;
+    text-align: center;
+}
+
+.back-button {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 8px 15px;
+    background-color: #d63384;
+    color: white;
+    border-radius: 10px;
+    text-decoration: none;
+}
+
+.back-button:hover {
+    background-color: #ffaad4;
+}
+
+/* styles.css */
+
+/* Navbar Styles */
+/* Navbar Styles */
+.navbar {
+    background-color: #ff69b4; /* Pink background */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    position: fixed;
+    top: 0;
+    left: 500px;
+    right: 0;
+    width: 100%;
+    z-index: 9999;
+    animation: fadeIn 1s ease-in-out;
+
+    display: flex;                /* enable flexbox */
+    justify-content: flex-end;    /* push items to the right */
+    align-items: center;          /* keep them vertically centered */
+}
+
+/* Navbar Links */
+.navbar a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;   /* spacing between links */
+    font-weight: bold;
+ 
+}
+
+
+/* Container for Navbar Contents */
+.navbar-container {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+/* Brand Name Styling */
+.navbar-brand {
+    font-size: 1.8rem;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+
+.navbar-brand:hover {
+    color: #d63384; /* Darker pink on hover */
+}
+
+/* Navbar Links Styles */
+.navbar-links {
+    display: flex;
+    list-style-type: none;
+    padding-left: 0;
+}
+
+/* Individual List Item in Navbar */
+.navbar-links li {
+    margin-left: 20px;
+}
+
+/* Styling for Logout Button */
+.nav-button {
+    background-color: white;
+    color: #ff69b4; /* Pink color for text */
+    border: 2px solid #ff69b4; /* Pink border */
+    padding: 10px 20px;
+    font-size: 1rem;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.3s;
+}
+
+.nav-button:hover {
+    background-color: #ff69b4; /* Pink background on hover */
+    color: white; /* White text on hover */
+    transform: scale(1.1); /* Slight zoom effect */
+}
+
+/* Animation for fade-in effect */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Responsive Design for Small Screens */
+@media (max-width: 768px) {
+    .navbar-container {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .navbar-links {
+        flex-direction: column;
+        gap: 10px;
+    }
+    
+    .navbar-links li {
+        margin-left: 0;
+    }
+}

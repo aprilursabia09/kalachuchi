@@ -1,0 +1,128 @@
+/* styles.css */
+
+/* Global Body Styling */
+body {
+    background: linear-gradient(135deg, #ffe6f0, #ffe6fa); /* Soft pink gradient background */
+    font-family: 'Poppins', sans-serif;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+    animation: fadeIn 1s ease; /* Smooth fade-in effect on page load */
+}
+
+/* Fade-in animation */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+/* Container for the registration form */
+.register-container {
+    background: white;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(255, 105, 180, 0.2); /* Soft pink shadow */
+    text-align: center;
+    width: 100%;
+    max-width: 450px;
+    animation: slideUp 1s ease-out; /* Slide-up effect when form loads */
+}
+
+/* Animation for the form container */
+@keyframes slideUp {
+    from {
+        transform: translateY(30px);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+/* Header Styling */
+.register-container h2 {
+    color: #ff69b4; /* Pink color for the title */
+    margin-bottom: 20px;
+    font-size: 1.8rem;
+    font-weight: bold;
+}
+
+/* Input Fields Styling */
+.register-container input {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 2px solid #ff69b4;
+    border-radius: 8px;
+    font-size: 1rem;
+    outline: none;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Input focus effect */
+.register-container input:focus {
+    border-color: #d63384; /* Darker pink border on focus */
+    box-shadow: 0 0 8px rgba(255, 105, 180, 0.3); /* Soft pink glow on focus */
+}
+
+/* Button Styling */
+.register-container button {
+    background-color: #ff69b4; /* Pink background */
+    border: none;
+    padding: 12px 25px;
+    color: white;
+    border-radius: 25px;
+    font-size: 1.1rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+/* Button hover effect */
+.register-container button:hover {
+    background-color: #d63384; /* Darker pink on hover */
+    transform: scale(1.05); /* Slight zoom effect on hover */
+}
+
+/* Styling for the 'Login here' link */
+.register-container a {
+    color: #ff69b4;
+    text-decoration: none;
+    font-size: 1rem;
+}
+
+.register-container a:hover {
+    text-decoration: underline;
+    font-weight: bold;
+}
+
+/* Spacing for the paragraph */
+.register-container p {
+    margin-top: 20px;
+}
+
+/* Responsive Design: Adjusting layout on small screens */
+@media (max-width: 600px) {
+    .register-container {
+        padding: 20px;
+        max-width: 90%; /* Ensure form fits well on mobile */
+    }
+
+    .register-container h2 {
+        font-size: 1.5rem;
+    }
+
+    .register-container button {
+        padding: 10px 20px;
+    }
+
+    .register-container input {
+        padding: 10px;
+    }
+}

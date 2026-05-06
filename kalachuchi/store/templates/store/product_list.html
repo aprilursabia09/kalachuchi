@@ -1,0 +1,33 @@
+{% for product in page_obj %}
+    <div class="product">
+        {% if product.image %}
+            <img src="{{ product.image.url }}" alt="{{ product.name }}" style="width:150px;height:150px;">
+        {% endif %}
+        <h3>{{ product.name }}</h3>
+        <p>{{ product.description }}</p>
+        <p>₱{{ product.price }}</p>
+
+        <a href="{% url 'edit_product' product.pk %}">Edit</a> |
+        <a href="{% url 'delete_product' product.pk %}">Delete</a>
+    </div>
+{% empty %}
+    <p>No products available yet!</p>
+{% endfor %}
+
+<div class="product">
+    {% if product.image %}
+        <img src="{{ product.image.url }}" alt="{{ product.name }}">
+    {% endif %}
+    <h3>{{ product.name }}</h3>
+    <p>{{ product.description }}</p>
+    <p class="price">₱{{ product.price }}</p>
+
+    <div class="category-badge">{{ product.category }}</div>
+
+    <a href="{% url 'edit_product' product.pk %}">Edit</a> |
+    <a href="{% url 'delete_product' product.pk %}">Delete</a>
+</div>
+
+{% if product.is_featured %}
+    <div class="featured-tag">Featured</div>
+{% endif %}

@@ -1,0 +1,102 @@
+/* styles.css */
+
+/* Basic reset for the page */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f1f1f1;
+    color: #333;
+}
+
+/* Container to center content */
+.container {
+    width: 80%;
+    max-width: 800px;
+    margin: 50px auto;
+    background-color: white;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    animation: fadeIn 1s ease-in-out;
+}
+
+/* Heading Style */
+h2 {
+    text-align: center;
+    font-size: 2rem;
+    color: #ff69b4; /* Pink color */
+    margin-bottom: 20px;
+    animation: fadeIn 1.5s ease-in-out;
+}
+
+/* Form Styling */
+.form-container {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: center; /* Center the form items horizontally */
+}
+
+form p {
+    font-size: 1rem;
+    margin: 5px 0;
+    width: 100%; /* Ensure form fields take up the full width */
+    text-align: left; /* Align the text for form labels */
+}
+
+/* Styling for form fields */
+input, textarea, select {
+    width: 100%; /* Make inputs and textarea take full width */
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    margin-bottom: 10px;
+    font-size: 1rem;
+    box-sizing: border-box;
+}
+
+/* Submit Button Styling */
+button[type="submit"] {
+    padding: 10px 20px;
+    background-color: #ff69b4; /* Pink background */
+    border: none;
+    color: white;
+    font-size: 1rem;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.3s;
+    animation: fadeIn 2s ease-in-out;
+}
+
+button[type="submit"]:hover {
+    background-color: #d63384; /* Darker pink on hover */
+    transform: scale(1.05);
+}
+
+/* Link Styling */
+.back-link {
+    display: inline-block;
+    text-decoration: none;
+    color: #ff69b4;
+    font-size: 1rem;
+    text-align: center;
+    margin-top: 20px;
+    transition: color 0.3s;
+}
+
+.back-link:hover {
+    color: #d63384; /* Darker pink on hover */
+}
+
+/* Animation for fade-in effect */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
